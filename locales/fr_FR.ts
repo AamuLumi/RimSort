@@ -425,8 +425,8 @@ Le tableau suivant affiche les doublons de mods regroupés par ID de package. S�
         <translation>{error_msg}&lt;br&gt;&lt;br&gt;Veuillez vérifier vos paramètres et réessayer.</translation>
     </message>
     <message>
-        <source>Search failed: {error_msg[:100]}...</source>
-        <translation>Échec de la recherche : {error_msg[:100]}…</translation>
+        <source>Search failed: {error_msg}...</source>
+        <translation>Échec de la recherche: {error_msg}…</</translation>
     </message>
     <message>
         <source>Filter: {visible_rows} of {rowCount} results visible</source>
@@ -5225,7 +5225,7 @@ Voir : https://www.rimworldwiki.com/wiki/Modding_Tutorials/About.xml</translati
     </message>
     <message>
         <source>todds</source>
-        <translation>todds</translation>
+        <translation>ToDDS</translation>
     </message>
     <message>
         <source>Quality preset</source>
